@@ -1,10 +1,12 @@
-Table of Contents
+**Table of Contents**
 
 * Overview
 * Michelle Kwok
 * Madeleine Duncan
 * Samuel Riddell
 * Elias Blanch
+
+***
 
 # Overview
 
@@ -24,9 +26,6 @@ Table of Contents
 
 
 # Elias Blanch
-
-
-
 
 
 
