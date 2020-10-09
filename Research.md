@@ -3,7 +3,7 @@
 * Overview
 * Michelle Kwok
 * Madeleine Duncan
-* Samuel Riddell
+* [Samuel Riddell](https://github.com/TheRiddler401/DECO3500-Mental-Wealth/wiki/Research#Samuel-Riddell)
 * Elias Blanch
 
 ***
