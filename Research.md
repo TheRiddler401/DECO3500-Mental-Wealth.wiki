@@ -1,10 +1,10 @@
 **Table of Contents**
 
-* Overview
-* Michelle Kwok
-* Madeleine Duncan
+* [Overview](https://github.com/TheRiddler401/DECO3500-Mental-Wealth/wiki/Research#Overview)
+* [Michelle Kwok](https://github.com/TheRiddler401/DECO3500-Mental-Wealth/wiki/Research#Michelle-Kwok)
+* [Madeleine Duncan](https://github.com/TheRiddler401/DECO3500-Mental-Wealth/wiki/Research#Madeleine-Duncan)
 * [Samuel Riddell](https://github.com/TheRiddler401/DECO3500-Mental-Wealth/wiki/Research#Samuel-Riddell)
-* Elias Blanch
+* [Elias Blanch](https://github.com/TheRiddler401/DECO3500-Mental-Wealth/wiki/Research#Elias-Blanch)
 
 ***
 
