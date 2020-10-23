@@ -21,17 +21,38 @@ or wireframes of your prototype may suffice.
 
 ### Preliminary Resarch
 
+### Existing Social Technologies
+
 ### Interview Analysis
-
-
 
 ## Concept
 
+### Concept Description
+
+### Justification
 
 ## Low-Fidelity Prototype
 
+### UX Design
+
+### Design Artefacts
+
+### Design Directions and Insights
 
 ## Changes to Concept & Prototype
 
+### Major Design Changes
+
+### Creation of Next Prototype 
 
 ## Medium-Fidelity Prototype
+
+### Prototype 
+
+### Evaluation Method
+
+### Evaluation
+
+## Finalising Prototype and Poster
+
+
