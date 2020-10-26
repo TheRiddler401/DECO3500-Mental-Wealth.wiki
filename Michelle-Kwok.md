@@ -31,14 +31,11 @@ Overview:
 ![low fidelity prototype slides](https://i.imgur.com/SuDkoEr.png)
 
 # Research Round 2
-## Continued Research and 
+## Continued Research
+
+## Revised Conceptual Requirements
 
 
 ## Medium-Fidelity Prototype
 
-
-
-## Changes to Concept & Prototype
-
-
-## Medium-Fidelity Prototype
+# Final Product
