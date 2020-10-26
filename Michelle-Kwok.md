@@ -12,6 +12,11 @@
 ## Preliminary Research
 Initial research was conducted via interview. The aim of this research round is to build an understanding of the problem space before any solution can be devised. I found this phase to be unsatisfactory in regards to the amount of data I wished to gather, therefore I aim to strive for better performance next round.
 
+A [Research Guide](https://docs.google.com/document/d/1Ka7We5AeMXdybHHjPfZt6Qd4iyG4TTKNHfpBbwYjyHg/edit?usp=sharing) was devised to aid group members in formulating effective questions.
+
+Response(s):
+[Response 1](https://docs.google.com/document/d/13niYZc2JIrb6uDOtDB54aq3b_xhK3nyIw7Gga_wRkU0/edit?usp=sharing)
+
 ## Concept
 Informed from the contextual inquiry, key findings include: 
 * The presence of a clear negative impact on socio-economic status after separation
@@ -27,11 +32,17 @@ This low fidelity prototype is likely to change as there has been no primary res
 
 Because of the inherent link between mental health and financial health, meeting these aims will very much also positively impact the domain space.
 
-Overview:
+Prototype Overview:
 ![low fidelity prototype slides](https://i.imgur.com/SuDkoEr.png)
 
 # Research Round 2
 ## Continued Research
+Interviews and testing this round contributed to the revision of conceptual requirements, clarification of context of use, and design insights for the next prototype iteration. 
+
+The [interview template](https://docs.google.com/document/d/14DqTHBkk_58PDLSwiY4Emk34F-QDz9E_kqHyjLdcBrQ/edit?usp=sharing) was designed to collect experiences that can potentially translate to design insights. Participants began the interview by discussing their past experiences of a coparented childhood and financial problems around the family dynamic. Then, they were handed the low-fidelity prototype to use while answering questions regarding their opinion on financial management for separated families.
+
+Response(s):
+
 
 ## Revised Conceptual Requirements
 
