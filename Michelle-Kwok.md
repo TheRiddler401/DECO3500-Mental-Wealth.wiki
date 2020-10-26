@@ -8,7 +8,8 @@
 
 ***
 
-## Research
+# Research Round 1
+## Preliminary Research
 Initial research was conducted via interview. The aim of this research round is to build an understanding of the problem space before any solution can be devised. I found this phase to be unsatisfactory in regards to the amount of data I wished to gather, therefore I aim to strive for better performance next round.
 
 ## Concept
@@ -29,8 +30,8 @@ Because of the inherent link between mental health and financial health, meeting
 Overview:
 ![low fidelity prototype slides](https://i.imgur.com/SuDkoEr.png)
 
-
-## Changes to Concept & Prototype
+# Research Round 2
+## Continued Research and 
 
 
 ## Medium-Fidelity Prototype
