@@ -1,10 +1,8 @@
 # Table of Contents
 
-* [Research](https://github.com/TheRiddler401/DECO3500-Mental-Wealth/wiki/Michelle-Kwok#Research)
-* [Concept](https://github.com/TheRiddler401/DECO3500-Mental-Wealth/wiki/Michelle-Kwok#Concept)
-* [Low-Fidelity Prototype](https://github.com/TheRiddler401/DECO3500-Mental-Wealth/wiki/Michelle-Kwok#Low-Fidelity-Prototype)
-* [Changes to Concept & Prototype](https://github.com/TheRiddler401/DECO3500-Mental-Wealth/wiki/Michelle-Kwok#Changes-to-Concept-&-Prototype)
-* [Medium-Fidelity Prototype](https://github.com/TheRiddler401/DECO3500-Mental-Wealth/wiki/Michelle-Kwok#Medium-Fidelity-Prototype)
+* [Research Round 1](https://github.com/TheRiddler401/DECO3500-Mental-Wealth/wiki/Michelle-Kwok#Research-Round-1)
+* [Research Round 2](https://github.com/TheRiddler401/DECO3500-Mental-Wealth/wiki/Michelle-Kwok#Research-Round-2)
+* [Final Product](https://github.com/TheRiddler401/DECO3500-Mental-Wealth/wiki/Michelle-Kwok#Final-Product)
 
 ***
 
@@ -87,6 +85,7 @@ Drawing upon these design insights, the prototype can be improved to better suit
 
 # Final Product
 Although there was no more additional rounds of evaluation due to time constraints, the prototype was still improved on to prepare a high fidelity, functional product to demonstrate as a proof-of-concept. This prototype simulates interaction to a higher degree, and only focuses on the most relevant features of the app in regards to responding to the domain space. This is the messaging and money transfer feature.
+
 [Prototype Link](https://www.figma.com/file/QUOcNnnjiZbRpgp3PdkCyY/CoParent-Finances-HIGH?node-id=0%3A1)
 ![high fidelity prototype slides](https://i.imgur.com/fp6rWbg.png)
  
