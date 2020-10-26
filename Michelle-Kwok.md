@@ -27,7 +27,7 @@ This low fidelity prototype is likely to change as there has been no primary res
 Because of the inherent link between mental health and financial health, meeting these aims will very much also positively impact the domain space.
 
 Flow Chart:
-![low fidelity prototype slides](https://imgur.com/a/f5L638T)
+<blockquote class="imgur-embed-pub" lang="en" data-id="a/f5L638T"  ><a href="//imgur.com/a/f5L638T">Low Fid Slides</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
 
 ## Changes to Concept & Prototype
 
