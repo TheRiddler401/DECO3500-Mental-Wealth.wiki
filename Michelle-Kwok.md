@@ -87,5 +87,6 @@ Drawing upon these design insights, the prototype can be improved to better suit
 
 # Final Product
 Although there was no more additional rounds of evaluation due to time constraints, the prototype was still improved on to prepare a high fidelity, functional product to demonstrate as a proof-of-concept. This prototype simulates interaction to a higher degree, and only focuses on the most relevant features of the app in regards to responding to the domain space. This is the messaging and money transfer feature.
-
+[Prototype Link](https://www.figma.com/file/QUOcNnnjiZbRpgp3PdkCyY/CoParent-Finances-HIGH?node-id=0%3A1)
+![high fidelity prototype slides](https://i.imgur.com/fp6rWbg.png)
  
