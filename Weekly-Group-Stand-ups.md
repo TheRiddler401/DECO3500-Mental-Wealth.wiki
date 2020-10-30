@@ -4,6 +4,8 @@ project at that point in time.
 ADD AN INTRODUCTION 
 EVERYTHING BELOW IS COPY PASTED, WILL CHANGE SOME THINGS AROUND. WONT BE WORKING ON IT UNTIL AFTER 8PM :). IF YOUR READING THIS FEEL FREE TO DO ANYTHING AND MESSAGE ME IF YOU NEED ANYTHING.
 
+Below is a summary of each studio and team meeting after their completion.
+
 # 4/09/2020 Studio Summary
 
 DONE:
