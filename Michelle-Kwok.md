@@ -46,6 +46,7 @@ The [interview template](https://docs.google.com/document/d/14DqTHBkk_58PDLSwiY4
 
 
 ## Findings & Design Insights
+[(Full insight/research table)](https://docs.google.com/document/d/1VdvCu5sBlxPraVLwESrIb9nL-vtyPkGfQoRW0pXJfeY/edit?usp=sharing)
 This round of research has found that:
 ### Budget/Savings apps are not in wide usage, especially for parents
 * Parents with financial management background are least likely to use apps
