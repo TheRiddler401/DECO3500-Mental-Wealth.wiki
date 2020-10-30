@@ -90,4 +90,5 @@ Although there were no more additional rounds of evaluation due to time constrai
 
 [Prototype Link](https://www.figma.com/file/QUOcNnnjiZbRpgp3PdkCyY/CoParent-Finances-HIGH?node-id=0%3A1)
 ![high fidelity prototype slides](https://i.imgur.com/fp6rWbg.png)
- 
+
+There were some gaps in evaluation that would be beneficial to address in future product investigations. In the two rounds of testing, there had not been any technical-based evaluation tools used. The overall data collected was highly qualitative, consisting of past experiences,  anecdotes and reflections. While this data had proven to be highly useful in the mapping of human values to design, there was a lack of technical data advising the design and conceptual requirements of the prototype. For future investigations, there should be a good mix of qualitative (interviews, study groups) and quantitative measures (surveys, timed on task).
