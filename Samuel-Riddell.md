@@ -3,7 +3,7 @@
 * [Preliminary Research](https://github.com/TheRiddler401/DECO3500-Mental-Wealth/wiki/Samuel-Riddell#Preliminary-Research)
 * [Low Fidelity Prototype](https://github.com/TheRiddler401/DECO3500-Mental-Wealth/wiki/Samuel-Riddell#Low-Fidelity-Prototype)
 * [Medium Fidelity Prototype](https://github.com/TheRiddler401/DECO3500-Mental-Wealth/wiki/Samuel-Riddell#Medium-Fidelity-Prototype)
-* [Final Product](https://github.com/TheRiddler401/DECO3500-Mental-Wealth/wiki/Samuel-Riddell#Final-Prototype)
+* [Final Product](https://github.com/TheRiddler401/DECO3500-Mental-Wealth/wiki/Samuel-Riddell#Final-Product)
 
 ***
 
@@ -79,7 +79,7 @@ From the above evaluation and analysis and more, the UI elements and functionali
 
 [Interactive Prototype](https://www.figma.com/file/CxfkCOGT9lTkGJYkCtXjFX/DECO3500-Medium-Prototype)
 
-** Final Product
+## Final Product
 
 For the final prototype for the application, there was no physical evaluation process that took place such as a cognitive or heuristic walkthrough. This was mainly due to unforeseen time constraints. Therefore, during production of this prototype, finishing touches to the application was applied such as more colourful UI elements. Furthermore, all of the main buttons are functional. 
 
