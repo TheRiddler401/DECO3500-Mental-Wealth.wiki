@@ -1,5 +1,3 @@
-FROM ASSESSMENT BRIEF: The record and outcomes of each stand-up meeting should be documented in the WIKI to capture the state and future directions of the project at that point in time.
-
 Below is a summary of each studio and team meeting after their completion. This helped give our team an overview of everything that has been done and the tasks that still needed to be completed. 
 
 # 4/09/2020 Studio Summary
