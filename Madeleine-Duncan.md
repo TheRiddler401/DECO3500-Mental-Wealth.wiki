@@ -14,7 +14,8 @@
 
 # Preliminary research
 
-Much of the preliminary research was completed 
+Much of the preliminary research was completed in both _A2: Domain Research_ and _[A3: Concept Proposal](https://docs.google.com/document/d/1TkAz_M94Rg9LdfEqyy5vq8_b9VcV_T6NJ4JFUWFl_2s/edit#heading=h.90nx95jdjrfr)_ which are both available to markers on blackboard and A3 by hyperlink for convenience. 
+
 Interview with a child psychologist
 Quality and type  of communication affects kids the most
 Child can become messenger 
