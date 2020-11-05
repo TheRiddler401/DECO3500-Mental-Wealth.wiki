@@ -33,14 +33,13 @@ The key points to come from that interview were:
 [Low Fidelity Prototype](https://documentcloud.adobe.com/link/review?uri=urn:aaid:scds:US:333d3d9a-b445-4613-86fa-0879eaf83d33)
 
 ## Evaluation
-Some 
+Generally positive feedback about the concept of the application from the interviews with most saying they believe it would be useful in their particular situations 
 
 # Medium Fidelity Prototype
 
 [Medium Fidelity Prototype](https://documentcloud.adobe.com/link/review?uri=urn:aaid:scds:US:ba02188a-53a3-4e8e-bacb-0591327270f7)
 Unfortunately my medium fidelity prototype was deleted so the given image above are the only screenshots I managed to get of it before it went however user evaluation was conducted on it.
 
-## Additional research
 ## Evaluation
 
 A Think Aloud evaluation was conducted for the medium fidelity prototype. Users were given the prompt “please verbalize your thoughts, feelings, and opinions while interacting with this app”. The think aloud was open ended and as users worked through the app their comments were recorded.
@@ -57,6 +56,12 @@ The full [think aloud](https://docs.google.com/document/d/15iZ7u7OUjDrAxeJQlpoOs
 
 [High Fidelity Prototype](https://documentcloud.adobe.com/link/review?uri=urn:aaid:scds:US:45088a0b-097c-4e0f-9efd-8b32a8bc7f25)
 
-Here is an interactive final proof-of-concept prototype. No more user evaluations were conducted on the final version.
+Here is an interactive final proof-of-concept prototype. No more user evaluations were conducted on the final version. To summarise the main social and mobile aspects of this prototype:
+- Context-aware: built from interviewing the target user group and experts
+- Has the ability to be synchronous or asynchronous: users can use the app at the same time or completely seperate times
+- Interaction: allows users to interact with each other
+
+This application is designed to be a crutch to help ex-couples communicate when there is a lack of trust. That is, it is to act like communicating without communicating for the benefit of shared children
+
 
 
