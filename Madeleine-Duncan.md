@@ -57,6 +57,6 @@ The full [think aloud](https://docs.google.com/document/d/15iZ7u7OUjDrAxeJQlpoOs
 
 [High Fidelity Prototype](https://documentcloud.adobe.com/link/review?uri=urn:aaid:scds:US:45088a0b-097c-4e0f-9efd-8b32a8bc7f25)
 
-Here is the final proof-of-concept prototype. No more user evaluations were conducted on the final version.
+Here is an interactive final proof-of-concept prototype. No more user evaluations were conducted on the final version.
 
 
