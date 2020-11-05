@@ -22,6 +22,7 @@ Child can become messenger
 Lots of negative communication not better than no communication
 A lot of it depends on what communication was like preceding the divorce
 
+[Full interview results](https://docs.google.com/document/d/1brKcYgCxrfD5KkcE7LEjQLGc2Wxp1hKNCeLUb0__q_A/edit#)
 [Interview guideline provided by group member Michelle Kwok](https://docs.google.com/document/d/1Ka7We5AeMXdybHHjPfZt6Qd4iyG4TTKNHfpBbwYjyHg/edit)
 
 
