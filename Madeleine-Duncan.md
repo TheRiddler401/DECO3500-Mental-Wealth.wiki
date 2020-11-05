@@ -1,10 +1,15 @@
 # Table of Contents
 
-* [Example](https://github.com/TheRiddler401/DECO3500-Mental-Wealth/wiki/Madeleine-Duncan#Example)
+* [Preliminary research](https://github.com/TheRiddler401/DECO3500-Mental-Wealth/wiki/Madeleine-Duncan#Preliminary-research)
+
+* [Low Fidelity Prototype](https://github.com/TheRiddler401/DECO3500-Mental-Wealth/wiki/Madeleine-Duncan#Low-Fidelity-Prototype)
+
+* [Medium Fidelity Prototype](https://github.com/TheRiddler401/DECO3500-Mental-Wealth/wiki/Madeleine-Duncan#Medium-Fidelity-Prototype)
+
+* [High Fidelity Prototype](https://github.com/TheRiddler401/DECO3500-Mental-Wealth/wiki/Madeleine-Duncan#High-Fidelity-Prototype)
 
 ***
 
-## Example
 
 
 # Preliminary research
