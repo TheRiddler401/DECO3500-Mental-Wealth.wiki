@@ -41,8 +41,16 @@ Some
 Unfortunately my medium fidelity prototype was deleted so the given image above are the only screenshots I managed to get of it before it went however user evaluation was conducted on it.
 
 ## Additional research
+## Evaluation
 
 A Think Aloud evaluation was conducted for the medium fidelity prototype. Users were given the prompt “please verbalize your thoughts, feelings, and opinions while interacting with this app”. The think aloud was open ended and as users worked through the app their comments were recorded.
+The full [think aloud](https://docs.google.com/document/d/15iZ7u7OUjDrAxeJQlpoOsNYGLoyF-gsmP6NcOCKBwbE/edit#) can be found here. Of the points presented by participants, the following suggestions were found to be shared by several participants:
+
+- Have the homepage upcoming events link directly to the calendar 
+- Have a chat function to cover information otherwise unable to be communicated through the other features of the app
+- Give the add event page a label incase it’s accidentally clicked so people know where they are
+- Have exit buttons for ease of  navigation
+- Have recently found items so everyone knows that that item has been found and can stop looking
 
 
 # High Fidelity Prototype
