@@ -18,20 +18,20 @@ A lot of it depends on what communication was like preceding the divorce
 
 
 # Low Fidelity Prototype
-![Low Fidelity Prototype](https://documentcloud.adobe.com/link/review?uri=urn:aaid:scds:US:333d3d9a-b445-4613-86fa-0879eaf83d33)
+[Low Fidelity Prototype](https://documentcloud.adobe.com/link/review?uri=urn:aaid:scds:US:333d3d9a-b445-4613-86fa-0879eaf83d33)
 
 the
 
 # Medium Fidelity Prototype
 
-![Medium Fidelity Prototype](https://documentcloud.adobe.com/link/review?uri=urn:aaid:scds:US:ba02188a-53a3-4e8e-bacb-0591327270f7)
+[Medium Fidelity Prototype](https://documentcloud.adobe.com/link/review?uri=urn:aaid:scds:US:ba02188a-53a3-4e8e-bacb-0591327270f7)
 
 ## Additional research
 
 
 # High Fidelity Prototype
 
-![High Fidelity Prototype](https://documentcloud.adobe.com/link/review?uri=urn:aaid:scds:US:45088a0b-097c-4e0f-9efd-8b32a8bc7f25)
+[High Fidelity Prototype](https://documentcloud.adobe.com/link/review?uri=urn:aaid:scds:US:45088a0b-097c-4e0f-9efd-8b32a8bc7f25)
  
 
 
