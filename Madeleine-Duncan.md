@@ -20,28 +20,29 @@ Much of the preliminary research was completed in both _A2: Domain Research_ and
 - Levels of communication between divorced parents has been found to be indicative of the success of co-parenting and thus the mental stability of the offspring (Lawrence et al, 2011).
 - Communication post divorce can be low and hostile especially because one of the leading causes of divorce is infidelity or extramarital affairs (Insider, 2020)
 
+Additional research was conducted through interviewing members of both the target user group (divorced parents and children of divorce) and field experts which informed the creation of the prototype. [Full interview results](https://docs.google.com/document/d/1brKcYgCxrfD5KkcE7LEjQLGc2Wxp1hKNCeLUb0__q_A/edit#) can be viewed here. The questions used were inspired by the [Interview guideline provided by group member Michelle Kwok](https://docs.google.com/document/d/1Ka7We5AeMXdybHHjPfZt6Qd4iyG4TTKNHfpBbwYjyHg/edit) . Lastly, a child psychologist was interviewed providing some of the most educated advice on the subject.
+The key points to come from that interview were: 
 
-Interview with a child psychologist
-Quality and type  of communication affects kids the most
-Child can become messenger 
-Lots of negative communication not better than no communication
-A lot of it depends on what communication was like preceding the divorce
-
-[Full interview results](https://docs.google.com/document/d/1brKcYgCxrfD5KkcE7LEjQLGc2Wxp1hKNCeLUb0__q_A/edit#)
-
-[Interview guideline provided by group member Michelle Kwok](https://docs.google.com/document/d/1Ka7We5AeMXdybHHjPfZt6Qd4iyG4TTKNHfpBbwYjyHg/edit)
+- The quality and type  of communication affects kids the most
+- The child can often become the messenger between parents
+- Lots of negative communication is not better than no communication
+- A lot of the effect of the communication depends on what communication was like preceding the divorce
 
 
 # Low Fidelity Prototype
 [Low Fidelity Prototype](https://documentcloud.adobe.com/link/review?uri=urn:aaid:scds:US:333d3d9a-b445-4613-86fa-0879eaf83d33)
 
-the
+## Evaluation
+Some 
 
 # Medium Fidelity Prototype
 
 [Medium Fidelity Prototype](https://documentcloud.adobe.com/link/review?uri=urn:aaid:scds:US:ba02188a-53a3-4e8e-bacb-0591327270f7)
+Unfortunately my medium fidelity prototype was deleted so the given image above are the only screenshots I managed to get of it before it went however user evaluation was conducted on it.
 
 ## Additional research
+
+A Think Aloud evaluation was conducted for the medium fidelity prototype. Users were given the prompt “please verbalize your thoughts, feelings, and opinions while interacting with this app”. The think aloud was open ended and as users worked through the app their comments were recorded.
 
 
 # High Fidelity Prototype
