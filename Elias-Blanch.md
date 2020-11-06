@@ -49,8 +49,31 @@ The prototype is an interactive wireframe
 # Research no. 2
 ## Evaluation and Feedback:
 
+ ------ Insert round 1 testing suite ------
+## Design insights and changes:
 
 ## Prototype 2 - Medium Fidelity:
+
+For this prototype, I chose to create a website using Wix as it was an interactive application that could be placed on an actual interactive whiteboard, as per the main feature of the concept.
+
+To see the development process please see the [miro board](https://miro.com/app/board/o9J_kh0HuSk=/) for how it developed. 
+
+**Home screen:**
+
+![home screen](https://github.com/eblanch202/deco3500-images-2020/blob/main/Two/Home%20page%20final%20round%202.PNG)
+
+**Settings screen:**
+
+![Settings screen](https://github.com/eblanch202/deco3500-images-2020/blob/main/Two/settings%20final%20with%20background.PNG)
+
+**Profile screen**
+
+![Profile screen](https://github.com/eblanch202/deco3500-images-2020/blob/main/Two/profile%20with%20backgrounn%20final.PNG)
+
+**Parents Notes example:**
+
+![claire dyslexia](https://github.com/eblanch202/deco3500-images-2020/blob/main/Two/claire%20dyslexia%20parent%20note.PNG)
+
 
 
 ***
@@ -67,7 +90,6 @@ Overall:
 * Found minor issues with the layout of the application such as things not staying as they where when the user changes pages
 * Notable that this type of application would be useful outside of a split family setting
 
-## Design insights and changes:
 
 ## Prototype 3 - High Fidelity/ Final Product:
 
