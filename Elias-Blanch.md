@@ -1,7 +1,7 @@
 # Table of Contents
 
-* [Research No. 1](https://github.com/TheRiddler401/DECO3500-Mental-Wealth/wiki/Elias-Blanch#Research-no.-1)
-* [Research No. 2](https://github.com/TheRiddler401/DECO3500-Mental-Wealth/wiki/Elias-Blanch#Research-no.-2)
+* [Research No. 1](https://github.com/TheRiddler401/DECO3500-Mental-Wealth/wiki/Elias-Blanch#Research-No.-1)
+* [Research No. 2](https://github.com/TheRiddler401/DECO3500-Mental-Wealth/wiki/Elias-Blanch#Research-No.-2)
 * [Final Product](https://github.com/TheRiddler401/DECO3500-Mental-Wealth/wiki/Elias-Blanch#Final-Product)
 
 ***
