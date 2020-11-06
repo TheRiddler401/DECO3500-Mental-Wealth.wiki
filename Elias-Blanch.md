@@ -1,10 +1,12 @@
 # Table of Contents
 
-* [Example](https://github.com/TheRiddler401/DECO3500-Mental-Wealth/wiki/Elias-Blanch#Example)
+* [Research No. 1](https://github.com/TheRiddler401/DECO3500-Mental-Wealth/wiki/Elias-Blanch#Research-no.-1)
+* [Research No. 2](https://github.com/TheRiddler401/DECO3500-Mental-Wealth/wiki/Elias-Blanch#Research-no.-2)
+* [Final Product](https://github.com/TheRiddler401/DECO3500-Mental-Wealth/wiki/Elias-Blanch#Final-Product)
 
 ***
 
-# Research no. 1:
+# Research no. 1
 The initial round of research was conducted was interviews to gain a scope of how the domain applied in real life, such as how it affected the dependants mental health and has that process was like at different ages. The interviews provided valuable information that affected my concept. In addition, prior to the initial round of research I had done [research on young peoples mental health](https://drive.google.com/file/d/14vlWRq30Ck8eV2v3G1sEAjCD3hK3t66E/view?usp=sharing) and found that during teenage years is the most volatile area in their life for developing mental health issues.
 
 For the interviews a [research guide](https://docs.google.com/document/d/1Ka7We5AeMXdybHHjPfZt6Qd4iyG4TTKNHfpBbwYjyHg/edit?usp=sharing) with questions and topics to answer was created, this was beneficial as the domain of split families dependants mental health is vast.
@@ -79,7 +81,7 @@ To see the development process please see the [miro board](https://miro.com/app/
 ***
 
 
-# Research no. 3
+# Final Product
 ## Evaluation and Feedback:
 
 [Testing Suite](https://drive.google.com/file/d/1s2kUjTb7y1nm7F4NkO6QFVyv0e_5mVYM/view?usp=sharing)
@@ -91,7 +93,7 @@ Overall:
 * Notable that this type of application would be useful outside of a split family setting
 
 
-## Prototype 3 - High Fidelity/ Final Product:
+## The Product:
 
 [Final Product](https://jmurderbot.wixsite.com/whiteboardmw)
 
