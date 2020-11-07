@@ -109,6 +109,7 @@ Access website here: [Final Product](https://jmurderbot.wixsite.com/whiteboardmw
 ![home](https://github.com/eblanch202/deco3500-images-2020/blob/main/three/home.PNG)
 
 **Kids Info Screen:**
+
 ![Kids info](https://github.com/eblanch202/deco3500-images-2020/blob/main/three/kid.PNG)
 
 
