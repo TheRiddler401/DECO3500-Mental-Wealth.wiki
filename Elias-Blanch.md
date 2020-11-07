@@ -102,25 +102,36 @@ Overall:
 
 ## The Product:
 
-[Final Product](https://jmurderbot.wixsite.com/whiteboardmw)
+Access website here: [Final Product](https://jmurderbot.wixsite.com/whiteboardmw)
 
-Home Screen:
+**Home Screen:**
+
 ![home](https://github.com/eblanch202/deco3500-images-2020/blob/main/three/home.PNG)
 
-Kids Info Screen:
+**Kids Info Screen:**
 ![Kids info](https://github.com/eblanch202/deco3500-images-2020/blob/main/three/kid.PNG)
 
-Kind Info Edit Pop Up Screen:
+
+**Kind Info Edit Pop Up Screen:**
+
 ![kid info edit](https://github.com/eblanch202/deco3500-images-2020/blob/main/three/edit%20kid%20info.PNG)
 
-Guest Access Screen:
+
+**Guest Access Screen:**
+
 ![guest](https://github.com/eblanch202/deco3500-images-2020/blob/main/three/guess%20area.PNG)
 
-Parents Notes Screen:
+
+**Parents Notes Screen:**
+
 ![Parents Notes](https://github.com/eblanch202/deco3500-images-2020/blob/main/three/parents%20notes.PNG)
 
-Profile Screen:
+
+**Profile Screen:**
+
 ![profile](https://github.com/eblanch202/deco3500-images-2020/blob/main/three/profile.PNG)
 
-Settings Screen:
+
+**Settings Screen:**
+
 ![settings](https://github.com/eblanch202/deco3500-images-2020/blob/main/three/settings.PNG)
