@@ -11,16 +11,15 @@ The initial round of research was conducted was interviews to gain a scope of ho
 
 For the interviews a [research guide](https://docs.google.com/document/d/1Ka7We5AeMXdybHHjPfZt6Qd4iyG4TTKNHfpBbwYjyHg/edit?usp=sharing) with questions and topics to answer was created, this was beneficial as the domain of split families dependants mental health is vast.
 
-Interview answers.
-
+[Interview answers.](https://drive.google.com/file/d/1IgkbaeJPajSXxxbKNF2ae2xM6uRvg7kS/view?usp=sharing)
 ## Findings:
 
-It was found that keeping the dependatns in the communication loop about what is happening in regards to divorce, planning, and family discussion is crucial to the dependants mental wellbeing. An issue that occurred for interviewees was that some ended up playing the middle-person between their parents and had to pass on information from one to the other, resulting in stress on them.
+It was found that keeping the dependants in the communication loop about what is happening in regards to divorce, planning, and family discussion is crucial to the dependant's mental wellbeing. An issue that occurred for interviewees was that some ended up playing the middle-person between their parents and had to pass on information from one to the other, resulting in stress on them.
 
 Key findings:
 * Communication between dependants and parents is often affected as parent's don't wish to stress the dependant but do so anyway by leaving them out of the conversation
 * Around the time of separation emotions are a mess for both parents and dependants, there is no way to stop that it seems
-* Seperations impacted the mental health of all dependants interviewed.
+* Separations impacted the mental health of all dependants interviewed.
 * Telling the dependant what was going on would have helped the dependants mental wellbeing
 * Dependants commented that planning became hard after separation.
 
@@ -51,15 +50,22 @@ The prototype is an interactive wireframe
 # Research round 2
 ## Evaluation and Feedback:
 
- ------ Insert round 1 testing suite ------
+[https://drive.google.com/file/d/1asDXTZ0nKom3JNqm_3JwIWc-8w5YyEkq/view?usp=sharing](Testing Suite)
+Additional Research
+
 ## Design insights and changes:
+
+From the first round of testing it was found that:
+* Options to personalise make the application more accessible and 
+* ----------------------------------------------------- continue
+
 
 ## Prototype 2 - Medium Fidelity:
 
 For this prototype, I chose to create a website using Wix as it was an interactive application that could be placed on an actual interactive whiteboard, as per the main feature of the concept.
 
 To see the development process please see the [miro board](https://miro.com/app/board/o9J_kh0HuSk=/) for how it developed. 
-
+![flow of prototype](https://github.com/eblanch202/deco3500-images-2020/blob/main/Two/flod.PNG)
 **Home screen:**
 
 ![home screen](https://github.com/eblanch202/deco3500-images-2020/blob/main/Two/Home%20page%20final%20round%202.PNG)
