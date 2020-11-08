@@ -78,7 +78,7 @@ From feedback and additional research, it was seen that stakeholders liked to be
 * Allows dependant to have a say
 * A fun way to improve the defendant's ability to plan
 
-** Needs of co-parenting: **
+**Needs of co-parenting:**
 
 * Keeping dependant connected with the other parent(s)
 * Keep former partner(s) in the loop of what is happening, be open and transparent as you can be
