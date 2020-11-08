@@ -130,6 +130,7 @@ Due to limited time, another round of testing wasn't feasible beyond the second 
 ## The Product:
 
 Access final prototype here: [Final Product](https://jmurderbot.wixsite.com/whiteboardmw)
+
 **NOTE: To access parents notes please use the password 'parents'**
 
 **Home Screen:**
