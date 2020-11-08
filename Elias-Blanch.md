@@ -95,7 +95,7 @@ From feedback and additional research, it was seen that stakeholders liked to be
 
 ## Prototype 2 - Medium Fidelity:
 
-For this prototype, I chose to create a website using Wix as it was an interactive application that could be placed on an actual interactive whiteboard, as per the main feature of the concept.
+For this prototype, I chose to create a website using Wix as it was an interactive application that could be placed on an actual interactive whiteboard, as per the main feature of the concept. 
 
 To see the development process please see the [miro board](https://miro.com/app/board/o9J_kh0HuSk=/) for how it developed. 
 ![flow of prototype](https://github.com/eblanch202/deco3500-images-2020/blob/main/Two/flod.PNG)
@@ -121,20 +121,33 @@ To see the development process please see the [miro board](https://miro.com/app/
 
 
 # Final Product
+Due to limited time, another round of testing wasn't feasible beyond the second prototype.
+
 ## Evaluation and Feedback:
+
+**Key take away:**
+
+* Have a space to record dependants information such as allergies
+* This system would work well for non-parenting situations
+* Overall, positive feedback, users enjoyed using the system
+* Having a more customisable home screen that allows one to change where things are placed and adding or taking things away from the screen would be beneficial to its use as a whiteboard
+* Found minor issues with the layout of the application such as things not staying as they were when the user changes pages
+
 
 [Testing Suite](https://drive.google.com/file/d/1s2kUjTb7y1nm7F4NkO6QFVyv0e_5mVYM/view?usp=sharing)
 
-Overall:
-* Positive feedback
-* All would use
-* Found minor issues with the layout of the application such as things not staying as they were when the user changes pages
-* Notable that this type of application would be useful outside of a split family setting
+## Design/ Concept Changes:
 
+* Have a kids space page that had the dependants information such as allergies, favourite items, and favourite food. This space also has a space for people make comments in the kid info page, these are filtered and checking for any negative comments, but this is so anyone can make a quick comment on information, updates on the kid from the kid, etc.
+* Changed the calendar system I was using to an internal one that, for the purpose of this prototype, does not require external calendar input.
+* Adjusted the menu bar so that users have access to their profile page and put settings on the far right as per normal design layouts.
+* Created a mobile-friendly version of the prototype- however, this is not the focus of the prototype.
+* Parents notes is not accessible from any page in the prototype, as it was a poor choice to only have it available from the home screen
 
 ## The Product:
 
-Access website here: [Final Product](https://jmurderbot.wixsite.com/whiteboardmw)
+Access final prototype here: [Final Product](https://jmurderbot.wixsite.com/whiteboardmw)
+**NOTE: To access parents notes please use the password 'parents'**
 
 **Home Screen:**
 
