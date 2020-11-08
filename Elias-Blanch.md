@@ -7,7 +7,7 @@
 ***
 
 # Research round 1
-The initial round of research was conducted was interviews to gain a scope of how the domain applied in real life, such as how it affected the dependants mental health and has that process was like at different ages. The interviews provided valuable information that affected my concept. In addition, prior to the initial round of research I had done [research on young peoples mental health](https://drive.google.com/file/d/14vlWRq30Ck8eV2v3G1sEAjCD3hK3t66E/view?usp=sharing) and found that during teenage years is the most volatile area in their life for developing mental health issues.
+The initial round of research was conducted was interviews to gain a scope of how the domain applied in real life, such as how it affected the dependants mental health and has that process was like at different ages. The interviews provided valuable information that affected my concept. In addition, prior to the initial round of research, I had done [research on young peoples mental health](https://drive.google.com/file/d/14vlWRq30Ck8eV2v3G1sEAjCD3hK3t66E/view?usp=sharing) and found that during teenage years is the most volatile area in their life for developing mental health issues.
 
 For the interviews a [research guide](https://docs.google.com/document/d/1Ka7We5AeMXdybHHjPfZt6Qd4iyG4TTKNHfpBbwYjyHg/edit?usp=sharing) with questions and topics to answer was created, this was beneficial as the domain of split families dependants mental health is vast.
 
@@ -35,9 +35,9 @@ Hence, the focus of my project is to help the mental health human dependants of 
 
 The first prototype was created using Adobe XD in a basic interactive wireframe design of a family planning application that would be displayed on a whiteboard in the house of each parent for everyone to view. 
 Key points of the prototype:
-* Allows shared planning via calendar
+* Allows shared planning via the calendar
 * Allows parents communication on child matters
-* Reduces stress on dependant by cluing them in to what is going on for planning
+* Reduces stress on dependant by cluing them into what is going on for planning
 * Stops dependants from having to pass on messages to the other parent as event plans are displayed on the calendar.
 The prototype is an interactive wireframe 
 [Low Prototype Link - Adobe XD](https://xd.adobe.com/view/6620eeba-bd09-49b4-94d9-2f65eb8beb76-3373/)
@@ -50,16 +50,25 @@ The prototype is an interactive wireframe
 # Research round 2
 ## Evaluation and Feedback:
 
-[Testing suite](https://drive.google.com/file/d/1asDXTZ0nKom3JNqm_3JwIWc-8w5YyEkq/view?usp=sharing)
+**[Testing suite](https://drive.google.com/file/d/1asDXTZ0nKom3JNqm_3JwIWc-8w5YyEkq/view?usp=sharing)**
 
-Additional Research ------------------------------------------
+**[Addtional Research - other options of family planning that are available ](https://drive.google.com/file/d/1y6SlJuCDY36Hc4Bv55sXSb1p4kcki4kE/view?usp=sharing)**
+
+### Key takeaways:
+* Personalisation options
+* No direct messaging options, else if there ensure that no message is able to be removed to keep a record of what has been said
+* Allow dependants to be in the loop of planning
+* Don't involve finance else more stress on the dependants
 
 ## Design insights and changes:
 
-From the first round of testing it was found that:
-* Options to personalise make the application more accessible and 
-* ----------------------------------------------------- continue
+**Messaging Options:**
+Messaging allows any tension between split parents to continue, which can impact their mental health negatively and thus their parenting is affected. Things to consider when having a messaging option is allowing any negative communication to occur, positive and neutral communication should be allowed - as suggested by the child psychologist that was interviewed in round 1 of research- hence the application should filter negative content via picking up any harsh messages. Messaging should not be allowed to be deleted, as if these where to be taken to a legal matter they should depict what exactly happened and not what has been edited to convey a certain meaning. Overall, messaging should not be a function my prototype has, but notes need to be allowed to be passed between parents only as dependants do not need to be aware of everything, therefore I propose a forum style messaging system that follows all set guides above.
 
+
+**Personalisation:**
+  
+--------------
 
 ## Prototype 2 - Medium Fidelity:
 
@@ -96,7 +105,7 @@ To see the development process please see the [miro board](https://miro.com/app/
 Overall:
 * Positive feedback
 * All would use
-* Found minor issues with the layout of the application such as things not staying as they where when the user changes pages
+* Found minor issues with the layout of the application such as things not staying as they were when the user changes pages
 * Notable that this type of application would be useful outside of a split family setting
 
 
