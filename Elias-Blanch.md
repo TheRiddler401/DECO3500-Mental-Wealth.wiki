@@ -99,23 +99,6 @@ For this prototype, I chose to create a website using Wix as it was an interacti
 
 To see the development process please see the [miro board](https://miro.com/app/board/o9J_kh0HuSk=/) for how it developed. 
 ![flow of prototype](https://github.com/eblanch202/deco3500-images-2020/blob/main/Two/flod.PNG)
-**Home screen:**
-
-![home screen](https://github.com/eblanch202/deco3500-images-2020/blob/main/Two/Home%20page%20final%20round%202.PNG)
-
-**Settings screen:**
-
-![Settings screen](https://github.com/eblanch202/deco3500-images-2020/blob/main/Two/settings%20final%20with%20background.PNG)
-
-**Profile screen**
-
-![Profile screen](https://github.com/eblanch202/deco3500-images-2020/blob/main/Two/profile%20with%20backgrounn%20final.PNG)
-
-**Parents Notes example:**
-
-![claire dyslexia](https://github.com/eblanch202/deco3500-images-2020/blob/main/Two/claire%20dyslexia%20parent%20note.PNG)
-
-
 
 ***
 
@@ -163,19 +146,9 @@ Access final prototype here: [Final Product](https://jmurderbot.wixsite.com/whit
 ![kid info edit](https://github.com/eblanch202/deco3500-images-2020/blob/main/three/edit%20kid%20info.PNG)
 
 
-**Guest Access Screen:**
-
-![guest](https://github.com/eblanch202/deco3500-images-2020/blob/main/three/guess%20area.PNG)
-
-
 **Parents Notes Screen:**
 
 ![Parents Notes](https://github.com/eblanch202/deco3500-images-2020/blob/main/three/parents%20notes.PNG)
-
-
-**Profile Screen:**
-
-![profile](https://github.com/eblanch202/deco3500-images-2020/blob/main/three/profile.PNG)
 
 
 **Settings Screen:**
