@@ -59,15 +59,38 @@ The prototype is an interactive wireframe
 * No direct messaging options, else if there ensure that no message is able to be removed to keep a record of what has been said
 * Allow dependants to be in the loop of planning
 * Don't involve finance else more stress on the dependants
+* Focus on the needs of co-parenting
 
 ## Design insights and changes:
 
 **Messaging Options:**
+
 Messaging allows any tension between split parents to continue, which can impact their mental health negatively and thus their parenting is affected. Things to consider when having a messaging option is allowing any negative communication to occur, positive and neutral communication should be allowed - as suggested by the child psychologist that was interviewed in round 1 of research- hence the application should filter negative content via picking up any harsh messages. Messaging should not be allowed to be deleted, as if these where to be taken to a legal matter they should depict what exactly happened and not what has been edited to convey a certain meaning. Overall, messaging should not be a function my prototype has, but notes need to be allowed to be passed between parents only as dependants do not need to be aware of everything, therefore I propose a forum style messaging system that follows all set guides above.
 
 
 **Personalisation:**
-  
+
+From feedback and additional research, it was seen that stakeholders liked to be able to personalise the application they are using. This also comes as an accessibility benefit as those with reading difficulties would be able to adjust the applications look to their preferences, such as different background colour or bigger text size.  
+
+**Having Dependants Involved With The Planning:**
+
+* Improves mental health by being informed by what is happening
+* Allows dependant to have a say
+* A fun way to improve the defendant's ability to plan
+
+** Needs of co-parenting: **
+
+* Keeping dependant connected with the other parent(s)
+* Keep former partner(s) in the loop of what is happening, be open and transparent as you can be
+* Plan ahead
+* Be flexible 
+
+**Hence, the application should support these needs by:**
+
+* Flexible planning, allowing the calendar to be changed easily
+* Making the application child-friendly, possibly even fun for them to interact with the idea of having an asynchronous, different location system in which the parent in the other household can connect with the dependant
+* A way for parents to communicate between each other in a safe way
+
 --------------
 
 ## Prototype 2 - Medium Fidelity:
