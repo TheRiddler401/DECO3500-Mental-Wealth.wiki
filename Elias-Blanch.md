@@ -18,7 +18,7 @@
 
 *  [Child Persona](https://drive.google.com/file/d/1NM7frA1mgFRaAVqLRXyrreaSb9J-Yuft/view?usp=sharing)
 
-* [Story Board](https://github.com/eblanch202/deco3500-images-2020/blob/main/three/story%20board.png)
+*  [Story Board](https://github.com/eblanch202/deco3500-images-2020/blob/main/three/story%20board.png)
 
 
 # Research round 1
@@ -137,8 +137,12 @@ Due to limited time, another round of testing wasn't feasible beyond the second 
 
 ## Additional Evaluation:
 ### Story Board and Personas:
+*  [Parent Persona](https://drive.google.com/file/d/1R7jRwsOpBvAJoMwgWfvRtr-HDOCg8_6f/view?usp=sharing)
 
-Storyboarding allows developers to consider situations in which the application would work in
+*  [Child Persona](https://drive.google.com/file/d/1NM7frA1mgFRaAVqLRXyrreaSb9J-Yuft/view?usp=sharing)
+
+*  [Story Board](https://github.com/eblanch202/deco3500-images-2020/blob/main/three/story%20board.png)
+Storyboarding allows developers to consider situations in which the application would work in certain scenarios. I had time to make up the personas that the system is based around, that being the Jones' family with a focus on Ezra's household. From the storyboarding, I got a deeper understanding of the need for the mobile phone friendly version and thus plan to focus more time designing it.
 
 ## Design/ Concept Changes:
 
@@ -157,22 +161,3 @@ Access final prototype here: [Final Product](https://jmurderbot.wixsite.com/whit
 **Home Screen:**
 
 ![home](https://github.com/eblanch202/deco3500-images-2020/blob/main/three/home.PNG)
-
-**Kids Info Screen:**
-
-![Kids info](https://github.com/eblanch202/deco3500-images-2020/blob/main/three/kid.PNG)
-
-
-**Kind Info Edit Pop Up Screen:**
-
-![kid info edit](https://github.com/eblanch202/deco3500-images-2020/blob/main/three/edit%20kid%20info.PNG)
-
-
-**Parents Notes Screen:**
-
-![Parents Notes](https://github.com/eblanch202/deco3500-images-2020/blob/main/three/parents%20notes.PNG)
-
-
-**Settings Screen:**
-
-![settings](https://github.com/eblanch202/deco3500-images-2020/blob/main/three/settings.PNG)
