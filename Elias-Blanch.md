@@ -14,6 +14,13 @@
 
 *  [Poster](https://drive.google.com/file/d/1NxLRecF7QxekZpIXyY4NpLIwaycV_S1O/view?usp=sharing)
 
+*  [Parent Persona](https://drive.google.com/file/d/1R7jRwsOpBvAJoMwgWfvRtr-HDOCg8_6f/view?usp=sharing)
+
+*  [Child Persona](https://drive.google.com/file/d/1NM7frA1mgFRaAVqLRXyrreaSb9J-Yuft/view?usp=sharing)
+
+* [Story Board](https://github.com/eblanch202/deco3500-images-2020/blob/main/three/story%20board.png)
+
+
 # Research round 1
 The initial round of research was conducted was interviews to gain a scope of how the domain applied in real life, such as how it affected the dependants mental health and has that process was like at different ages. The interviews provided valuable information that affected my concept. In addition, prior to the initial round of research, I had done [research on young peoples mental health](https://drive.google.com/file/d/14vlWRq30Ck8eV2v3G1sEAjCD3hK3t66E/view?usp=sharing) and found that during teenage years is the most volatile area in their life for developing mental health issues.
 
@@ -35,9 +42,10 @@ Another group member talked to a child psychologist about how a mobile or social
 
 ## Concept:
 
-From findings, a way to have communication with all family members through a joint platform of planning.
+From findings, a way to have communication with all family members through a joint platform of planning. 
 
 Hence, the focus of my project is to help the mental health human dependants of split families by stopping them from being the middle-person of communication between parents. Thus, we must first assume that these split families are not abusive, dependants still live at home, all parents have homes, electricity and internet. 
+The system would be both a mobile and social technology, as it will allow communication, collaboration, interaction, presence, both synchronous or asynchronous use, as well as context-diverse, context-independent, location-related, and public or private use of technology.
 
 ## Prototype 1 - Low Fidelity:
 
@@ -126,6 +134,11 @@ Due to limited time, another round of testing wasn't feasible beyond the second 
 
 
 [Testing Suite](https://drive.google.com/file/d/1s2kUjTb7y1nm7F4NkO6QFVyv0e_5mVYM/view?usp=sharing)
+
+## Additional Evaluation:
+### Story Board and Personas:
+
+Storyboarding allows developers to consider situations in which the application would work in
 
 ## Design/ Concept Changes:
 
