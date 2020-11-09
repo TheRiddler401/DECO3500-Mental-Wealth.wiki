@@ -7,7 +7,7 @@
 ***
 # Links to the:
 
-*  [Final Product](ttps://jmurderbot.wixsite.com/whiteboardmw)
+*  [Final Product](https://jmurderbot.wixsite.com/whiteboardmw)
 
 *  [Promotional Video](https://youtu.be/3rO8_5i-AvY) 
 
