@@ -1,11 +1,12 @@
 # Table of Contents
 
+* [Links](https://github.com/TheRiddler401/DECO3500-Mental-Wealth/wiki/Elias-Blanch#Links)
 * [Research round 1](https://github.com/TheRiddler401/DECO3500-Mental-Wealth/wiki/Elias-Blanch#Research-round-1)
 * [Research round 2](https://github.com/TheRiddler401/DECO3500-Mental-Wealth/wiki/Elias-Blanch#Research-round-2)
 * [Final Product](https://github.com/TheRiddler401/DECO3500-Mental-Wealth/wiki/Elias-Blanch#Final-Product)
 
 ***
-# Links to the:
+# Links:
 
 *  [Final Product](https://jmurderbot.wixsite.com/whiteboardmw)
 
