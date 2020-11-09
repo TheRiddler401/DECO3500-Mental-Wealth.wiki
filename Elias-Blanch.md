@@ -24,7 +24,7 @@ For the interviews a [research guide](https://docs.google.com/document/d/1Ka7We5
 
 It was found that keeping the dependants in the communication loop about what is happening in regards to divorce, planning, and family discussion is crucial to the dependant's mental wellbeing. An issue that occurred for interviewees was that some ended up playing the middle-person between their parents and had to pass on information from one to the other, resulting in stress on them.
 
-Key findings:
+**Key findings:**
 * Communication between dependants and parents is often affected as parent's don't wish to stress the dependant but do so anyway by leaving them out of the conversation
 * Around the time of separation emotions are a mess for both parents and dependants, there is no way to stop that it seems
 * Separations impacted the mental health of all dependants interviewed.
