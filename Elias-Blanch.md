@@ -7,11 +7,11 @@
 ***
 # Links to the:
 
-*  [https://jmurderbot.wixsite.com/whiteboardmw](Final Product) 
+*  [Final Product](ttps://jmurderbot.wixsite.com/whiteboardmw)
 
-*  [https://youtu.be/3rO8_5i-AvY](Promotional Video) 
+*  [Promotional Video](https://youtu.be/3rO8_5i-AvY) 
 
-*  [https://drive.google.com/file/d/1NxLRecF7QxekZpIXyY4NpLIwaycV_S1O/view?usp=sharing](Poster)
+*  [Poster](https://drive.google.com/file/d/1NxLRecF7QxekZpIXyY4NpLIwaycV_S1O/view?usp=sharing)
 
 # Research round 1
 The initial round of research was conducted was interviews to gain a scope of how the domain applied in real life, such as how it affected the dependants mental health and has that process was like at different ages. The interviews provided valuable information that affected my concept. In addition, prior to the initial round of research, I had done [research on young peoples mental health](https://drive.google.com/file/d/14vlWRq30Ck8eV2v3G1sEAjCD3hK3t66E/view?usp=sharing) and found that during teenage years is the most volatile area in their life for developing mental health issues.
