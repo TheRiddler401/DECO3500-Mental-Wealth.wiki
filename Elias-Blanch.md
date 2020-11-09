@@ -142,6 +142,7 @@ Due to limited time, another round of testing wasn't feasible beyond the second 
 *  [Child Persona](https://drive.google.com/file/d/1NM7frA1mgFRaAVqLRXyrreaSb9J-Yuft/view?usp=sharing)
 
 *  [Story Board](https://github.com/eblanch202/deco3500-images-2020/blob/main/three/story%20board.png)
+
 Storyboarding allows developers to consider situations in which the application would work in certain scenarios. I had time to make up the personas that the system is based around, that being the Jones' family with a focus on Ezra's household. From the storyboarding, I got a deeper understanding of the need for the mobile phone friendly version and thus plan to focus more time designing it.
 
 ## Design/ Concept Changes:
